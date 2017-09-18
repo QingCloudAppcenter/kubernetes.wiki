@@ -17,5 +17,5 @@ hello world app
 正常下载镜像，
 
 wordpress app
-正常下载镜像，创建lb。
+正常下载镜像，创建lb,外部ip可以访问。
 
