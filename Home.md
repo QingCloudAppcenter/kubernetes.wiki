@@ -1,1 +1,1 @@
-test case
+[Test case](/Test-case)
